@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember &amp; Tide — a duel of three suits</title>
+<meta name="description" content="An original offline card game: break the ward, counter the intent, chain the resonance.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="lanterns" aria-hidden="true">
+  <span class="lantern l1"></span><span class="lantern l2"></span><span class="lantern l3"></span>
+  <span class="lantern l4"></span><span class="lantern l5"></span>
+</div>
+<header class="masthead">
+  <h1 class="brand">▲ Ember <span class="amp">&amp;</span> Tide ≋</h1>
+  <p class="brand-sub">break the ward · counter the intent · chain the resonance</p>
+</header>
+<main id="table" aria-label="Ember and Tide card duel table"></main>
+<div id="overlay"></div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
